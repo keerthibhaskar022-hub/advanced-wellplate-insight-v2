@@ -1,0 +1,5 @@
+{
+  "name": "Advanced-wellpate-insight",
+  "description": "An application to analyze 96-well culture plate images. Users can upload an image, calibrate the well grid, and get estimated cell counts based on color intensity.",
+  "requestFramePermissions": []
+}
